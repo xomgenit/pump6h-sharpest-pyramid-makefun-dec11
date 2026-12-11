@@ -9,9 +9,9 @@
 // answers with the orders for that slot, which fill two slots later. Determinism
 // is total: the strategy never reads the wall clock or any randomness.
 //
-// Variant A (PARAMS_A) is the shipped tuning: confirmed-run entries with a
-// reserve-growth check, pyramid adds into strength up to 1.2 SOL per coin, wide
-// stops so bonding-curve noise does not shake the bot out of a graduation ride.
+// Variant B (PARAMS_B) is the shipped tuning: dip-reload entries on a confirmed
+// run, pyramid adds into strength up to 1 SOL per coin, wide stops so
+// bonding-curve noise does not shake the bot out of a graduation ride.
 
 import { runBot } from './vendor/makefun-bot.ts';
 import { createStrategy, PARAMS_B } from './strategy.ts';
